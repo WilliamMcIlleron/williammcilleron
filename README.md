@@ -122,6 +122,6 @@ does: you can force a move and get away with it exactly once.
 
 ### Say hello
 
-- [williamjonahmci@gmail.com](mailto:william@williammcilleron.com)
+- [william@williammcilleron.com](mailto:william@williammcilleron.com)
 - [LinkedIn](https://linkedin.com/in/williammcilleron)
 - [Instagram](https://instagram.com/will.builds.things)
